@@ -1,7 +1,7 @@
 <html>
-<head><title>Database Connection Test</title><head>
+<head><title>SixSeven Scrum Team</title><head>
 <body>
-<h1>Northland Analytics PHP/MySQL Test Page</h1>
+<h1>SixSeven Employee Management System</h1>
 <p>Database Records Found</p>
 <?php
 
